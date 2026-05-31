@@ -1,0 +1,27 @@
+# .gitignore
+
+# Video files (don't upload to GitHub, too large)
+movies/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+
+# System files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+node_modules/
+dist/
+build/

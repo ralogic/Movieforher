@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Hub - Watch & Download</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">🎬 Movie Hub</h1>
+                <p class="tagline">Watch & Download Your Favorite Movies</p>
+            </div>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-box" 
+                placeholder="Search movies..."
+                autocomplete="off"
+            >
+        </div>
+
+        <!-- Movies Grid -->
+        <main class="movies-container" id="moviesContainer">
+            <!-- Movies will be loaded here by JavaScript -->
+        </main>
+
+        <!-- Movie Modal -->
+        <div id="movieModal" class="modal">
+            <div class="modal-content">
+                <button class="close-btn" onclick="closeModal()">&times;</button>
+                <div class="modal-body">
+                    <video id="moviePlayer" class="video-player" controls>
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="movie-info">
+                        <h2 id="movieTitle"></h2>
+                        <p id="movieDescription"></p>
+                        <div class="action-buttons">
+                            <a id="downloadBtn" href="#" class="btn btn-download" download>
+                                ⬇️ Download
+                            </a>
+                            <button class="btn btn-close" onclick="closeModal()">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Movie Hub. Enjoy watching! 🍿</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
